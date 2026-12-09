@@ -142,16 +142,16 @@ img_hsv[:,:,2] = cv2.equalizeHist(img_hsv[:, :, 2])
 img_eq = cv2.cvtColor(img_hsv, cv2.COLOR_HSV2BGR)
  plt.imshow(img_eq[:,:,::-1]); plt.title('Equalized Image');plt.show()
 
-
+```
 ## 8. Display the original and equalized color images.
 ```
 plt.figure(figsize = (20,10))
 plt.subplot(221); plt.imshow(img[:, :, ::-1]); plt.title('Original Color Image')
 plt.subplot(222); plt.imshow(img_eq[:, :, ::-1]); plt.title('Equalized Image')
 plt.show()
-```
-<img width="1462" height="516" alt="image" src="https://github.com/user-attachments/assets/58914272-8fd9-440c-b0df-7d1044247108" />
 
+<img width="1462" height="516" alt="image" src="https://github.com/user-attachments/assets/58914272-8fd9-440c-b0df-7d1044247108" />
+```
 
 
 
